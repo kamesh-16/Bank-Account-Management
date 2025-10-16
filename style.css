@@ -1,0 +1,70 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+  }
+  .container {
+    background: #fff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  h1 {
+    color: #2d3436;
+  }
+  input, select, button {
+    width: 85%;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 8px;
+    border: 1px solid #dfe6e9;
+    font-size: 16px;
+    outline: none;
+  }
+  button {
+    background-color: #0984e3;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background-color: #74b9ff;
+  }
+  #logoutBtn {
+    background-color: #d63031;
+  }
+  #logoutBtn:hover {
+    background-color: #ff7675;
+  }
+  .balance {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #0984e3;
+  }
+  .history {
+    text-align: left;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 15px;
+  }
+  .history-item {
+    padding: 5px;
+    border-bottom: 1px solid #dcdde1;
+  }
+  .deposit {
+    color: green;
+  }
+  .withdraw {
+    color: red;
+  }
+  .hidden {
+    display: none;
+  }

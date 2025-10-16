@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Bank Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Signup Section -->
+  <div class="container" id="signupPage">
+    <h1>Sign Up</h1>
+    <input type="text" id="signupUser" placeholder="Enter username" />
+    <input type="password" id="signupPass" placeholder="Enter password" />
+    <button type="button" id="signupBtn">Create Account</button>
+    <p>Already have an account? <a href="#" id="toLogin">Login</a></p>
+  </div>
+
+  <!-- Login Section -->
+  <div class="container hidden" id="loginPage">
+    <h1>Login</h1>
+    <input type="text" id="loginUser" placeholder="Enter username" />
+    <input type="password" id="loginPass" placeholder="Enter password" />
+    <button type="button" id="loginBtn">Login</button>
+    <p>New user? <a href="#" id="toSignup">Sign Up</a></p>
+  </div>
+
+  <!-- Dashboard Section -->
+  <div class="container hidden" id="dashboardPage">
+    <h1 id="welcomeUser"></h1>
+    <div class="balance">Balance: ₹<span id="balance">0</span></div>
+    <select id="type">
+      <option value="deposit">Deposit</option>
+      <option value="withdraw">Withdraw</option>
+    </select>
+    <input type="number" id="amount" placeholder="Enter amount" />
+    <button type="button" id="submitTxBtn">Submit</button>
+    <button type="button" id="logoutBtn">Logout</button>
+    <div class="history" id="history">
+      <h3>Transaction History</h3>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  </body>
+  </html>
